@@ -13,6 +13,9 @@ Aplikasi pencatat keuangan pribadi (web app mobile, bisa di-install sebagai PWA)
 - Scan Struk (foto struk dilampirkan, isi total manual; belum ada OCR)
 - Tema Terang/Bold/Pastel, bahasa ID/EN (sebagian), kunci PIN, backup/restore JSON
 
+## Pasang sebagai aplikasi Android (APK)
+Setiap push ke `main` otomatis membuat APK lewat GitHub Actions. Buka tab **Releases** di repo, unduh `Mucuans.apk`, lalu pasang di HP (izinkan "install dari sumber tidak dikenal").
+
 ## Cara pakai
 Di HP: unduh file `Mucuans.html` saja (satu file, tidak perlu ekstrak ZIP) lalu buka dengan Chrome.
 
