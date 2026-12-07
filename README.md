@@ -14,6 +14,8 @@ Aplikasi pencatat keuangan pribadi (web app mobile, bisa di-install sebagai PWA)
 - Tema Terang/Bold/Pastel, bahasa ID/EN (sebagian), kunci PIN, backup/restore JSON
 
 ## Cara pakai
+Di HP: unduh file `Mucuans.html` saja (satu file, tidak perlu ekstrak ZIP) lalu buka dengan Chrome.
+
 Buka `index.html` langsung di browser, atau jalankan server statis:
 
 ```
