@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" fill="#d9b8f5"/>
+<ellipse cx="256" cy="290" rx="150" ry="125" fill="#fff" stroke="#1a1a1a" stroke-width="14"/>
+<circle cx="140" cy="175" r="38" fill="#fff" stroke="#1a1a1a" stroke-width="14"/>
+<circle cx="372" cy="175" r="38" fill="#fff" stroke="#1a1a1a" stroke-width="14"/>
+<circle cx="205" cy="270" r="14" fill="#1a1a1a"/><circle cx="307" cy="270" r="14" fill="#1a1a1a"/>
+<ellipse cx="256" cy="320" rx="30" ry="20" fill="#f7a8d0" stroke="#1a1a1a" stroke-width="10"/>
+<text x="256" y="455" font-family="Arial" font-weight="900" font-size="60" text-anchor="middle" fill="#1a1a1a">Rp</text>
+</svg>

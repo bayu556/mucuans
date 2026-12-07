@@ -1,0 +1,23 @@
+# Mucuans
+
+Aplikasi pencatat keuangan pribadi (web app mobile, bisa di-install sebagai PWA). Tanpa backend dan tanpa build step; data tersimpan di browser (localStorage).
+
+## Fitur
+- Dompet/aset dengan warna kartu, saldo awal, dan total aset yang bisa diatur
+- Catat pemasukan, pengeluaran, dan transfer antar dompet
+- Transaksi: pencarian, filter tipe, waktu, kategori, dompet, urutan, ekspor CSV
+- Report: arus kas, kekayaan & portofolio, ringkasan, statistik, pengeluaran per kategori
+- Cuan Performance: target bulanan dan perbandingan 6 bulan
+- Budgeting Challenge: limit per kategori, mingguan/bulanan/kustom, ulang otomatis
+- Dream Journey (nabung), Hutang & Piutang, Investasi, kelola kategori
+- Scan Struk (foto struk dilampirkan, isi total manual; belum ada OCR)
+- Tema Terang/Bold/Pastel, bahasa ID/EN (sebagian), kunci PIN, backup/restore JSON
+
+## Cara pakai
+Buka `index.html` langsung di browser, atau jalankan server statis:
+
+```
+python3 -m http.server 8000
+```
+
+lalu buka http://localhost:8000. Untuk install di HP, buka lewat HTTPS (mis. GitHub Pages) lalu "Add to Home screen".
